@@ -1,0 +1,1 @@
+This document outlines what each file in this directory does regarding Docker
